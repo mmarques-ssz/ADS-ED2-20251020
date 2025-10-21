@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\projFilas\projFilas\bin\Debug\projFilas.exe.config
+C:\Users\aluno\source\repos\projFilas\projFilas\bin\Debug\projFilas.exe
+C:\Users\aluno\source\repos\projFilas\projFilas\bin\Debug\projFilas.pdb
+C:\Users\aluno\source\repos\projFilas\projFilas\obj\Debug\projFilas.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\projFilas\projFilas\obj\Debug\projFilas.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\projFilas\projFilas\obj\Debug\projFilas.exe
+C:\Users\aluno\source\repos\projFilas\projFilas\obj\Debug\projFilas.pdb
+C:\Users\aluno\source\repos\projFilas\projFilas\obj\Debug\projFilas.exe.config
